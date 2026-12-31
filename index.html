@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090914">
+  <meta name="description" content="وب‌سایت رسمی استودیوی RPM؛ معرفی بازی RTR CITY1 و اخبار انتشار آن.">
+  <title>RPM | RTR CITY1</title>
+  <style>
+    :root{--bg:#090914;--panel:#121222;--purple:#9b5cff;--pink:#d45cff;--text:#f5f2ff;--muted:#b6b0c9}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 80% 0%,#28124b 0,transparent 42%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#090914df;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
+    nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-weight:900;letter-spacing:1px;font-size:20px}.brand span{color:var(--purple)}
+    .links{display:flex;gap:22px;color:var(--muted);font-size:13px}.links a:hover{color:white}
+    .hero{padding:78px 0 60px;min-height:460px;display:flex;align-items:center;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;inset:auto -5% 0;height:150px;opacity:.55;background:linear-gradient(180deg,transparent,#161027),repeating-linear-gradient(90deg,#35215b 0 34px,transparent 34px 48px);clip-path:polygon(0 45%,8% 45%,8% 15%,15% 15%,15% 55%,24% 55%,24% 28%,32% 28%,32% 5%,39% 5%,39% 52%,48% 52%,48% 20%,56% 20%,56% 43%,65% 43%,65% 0,73% 0,73% 52%,83% 52%,83% 25%,91% 25%,91% 48%,100% 48%,100% 100%,0 100%)}
+    .hero-content{position:relative;z-index:1;max-width:700px}
+    .eyebrow{color:#c99bff;font-size:12px;letter-spacing:2px;font-weight:bold}
+    h1{font-size:clamp(42px,8vw,76px);line-height:1.2;margin:12px 0}
+    h1 span{color:var(--purple)}.lead{color:var(--muted);max-width:600px;font-size:16px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:11px 22px;border-radius:10px;font-weight:bold;font-size:14px;border:1px solid #ffffff24}
+    .primary{background:linear-gradient(110deg,#7839d6,#b44ee8);border:0;color:white;box-shadow:0 10px 35px #8c42d844}
+    .secondary{background:#ffffff08}
+    section{padding:46px 0}.section-title{font-size:26px;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 24px;font-size:14px}
+    .card{background:linear-gradient(145deg,#171629,#10101d);border:1px solid #ffffff12;border-radius:18px;padding:24px}
+    .game{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:stretch}
+    .game-art{min-height:230px;border-radius:14px;background:radial-gradient(circle at 50% 35%,#6e39a8 0,#25133d 35%,#10101c 75%);display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;position:relative;overflow:hidden}
+    .game-art:after{content:"";position:absolute;bottom:0;left:0;right:0;height:60px;background:repeating-linear-gradient(90deg,#21182f 0 24px,#33204a 24px 39px)}
+    .art-title{z-index:1;font-size:34px;font-weight:900;text-shadow:0 5px 25px #000}.art-title span{color:#d59aff}
+    .game-copy h3{font-size:23px;margin:0 0 8px}.game-copy p{color:var(--muted);font-size:14px}
+    .status{display:inline-block;color:#d8b8ff;background:#8f50d522;border:1px solid #a86cff55;border-radius:30px;padding:3px 12px;font-size:11px}
+    .notice{margin-top:16px;padding:13px 15px;border-right:3px solid var(--purple);background:#a05aff12;border-radius:8px;color:#d9c8ef;font-size:13px}
+    .about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.mini h3{margin:0 0 5px;font-size:16px}.mini p{margin:0;color:var(--muted);font-size:13px}
+    footer{border-top:1px solid #ffffff14;padding:25px 0;color:var(--muted);font-size:12px}
+    .foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:700px){.links{gap:12px;font-size:11px}.hero{padding:58px 0 45px;min-height:400px}.game{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}.card{padding:18px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#top">RPM</a>
+  <div class="links"><a href="#game">بازی</a><a href="#about">درباره استودیو</a><a href="#contact">ارتباط</a></div>
+</nav></div></header>
+<main id="top">
+  <div class="wrap hero"><div class="hero-content">
+    <div class="eyebrow">OFFICIAL WEBSITE · RPM</div>
+    <h1>دنیای بازی،<br><span>با امضای RPM</span></h1>
+    <p class="lead">به وب‌سایت رسمی RPM Studio خوش آمدید. در اینجا می‌توانید بازی منتشرشده استودیو، خبرها و راه‌های ارتباطی را دنبال کنید.</p>
+    <div class="actions"><a class="btn primary" href="#game">مشاهده RTR_CITY1</a><a class="btn secondary" href="#about">درباره ما</a></div>
+  </div></div>
+
+  <section id="game"><div class="wrap">
+    <h2 class="section-title">بازی منتشرشده</h2><p class="sub">عنوانی که در حال حاضر در وب‌سایت معرفی می‌شود.</p>
+    <div class="card game">
+      <div class="game-art"><div class="art-title">RTR <span>CITY1</span></div></div>
+      <div class="game-copy">
+        <span class="status">بازی آماده انتشار / معرفی</span>
+        <h3>RTR CITY1</h3>
+        <p>صفحه رسمی معرفی بازی RTR CITY1 از استودیوی RPM.</p>
+        <p>اطلاعات تکمیلی، تصاویر و لینک دریافت بازی پس از نهایی‌شدن انتشار در همین صفحه قرار می‌گیرد.</p>
+        <div class="actions"><a class="btn primary" href="./RTR_CITY1.apk" download>دانلود APK بازی</a></div>
+        <div class="notice" id="download">فایل APK بازی در همین وب‌سایت قرار دارد. برای دریافت، دکمه دانلود را بزنید.</div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="about"><div class="wrap">
+    <h2 class="section-title">درباره RPM</h2><p class="sub">استودیوی سازنده و منتشرکننده بازی‌های مستقل.</p>
+    <div class="about-grid">
+      <div class="card mini"><h3>بازی‌ها</h3><p>در حال حاضر RTR CITY1 عنوان آماده معرفی است.</p></div>
+      <div class="card mini"><h3>خبرها</h3><p>اطلاعیه‌ها و تغییرات بازی در این وب‌سایت منتشر می‌شوند.</p></div>
+      <div class="card mini"><h3>پشتیبانی</h3><p>راه ارتباطی رسمی پس از اعلام از سوی استودیو در این بخش درج خواهد شد.</p></div>
+    </div>
+  </div></section>
+  <section id="contact"><div class="wrap"><div class="card">
+    <h2 class="section-title">ارتباط با ما</h2>
+    <p class="sub" style="margin-bottom:0">برای ارتباط با پشتیبانی و استودیو از ایمیل زیر استفاده کنید:</p><p><a class="btn secondary" href="mailto:elyasayazi1@gmail.com">elyasayazi1@gmail.com</a></p>
+  </div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© RPM</span><span>وب‌سایت رسمی · RTR CITY1</span></div></footer>
+</body></html>
